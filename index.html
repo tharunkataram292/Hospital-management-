@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>HealthCare Hospital</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <h2>HealthCare Hospital</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#doctors">Doctors</a>
+            <a href="#appointment">Appointment</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <h1>Your Health Is Our Priority</h1>
+
+        <p>
+            We provide quality healthcare services
+            for you and your family.
+        </p>
+
+        <a href="#appointment" class="btn">
+            Book Appointment
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Our Hospital</h2>
+
+        <p>
+            HealthCare Hospital provides quality medical
+            treatment with experienced doctors,
+            modern equipment and patient care.
+        </p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2>Our Medical Services</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <h3>Cardiology</h3>
+                <p>Heart care and treatment.</p>
+            </div>
+
+            <div class="card">
+                <h3>Neurology</h3>
+                <p>Brain and nervous system care.</p>
+            </div>
+
+            <div class="card">
+                <h3>Orthopedics</h3>
+                <p>Bone and joint treatment.</p>
+            </div>
+
+            <div class="card">
+                <h3>Emergency</h3>
+                <p>Emergency medical services.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section id="doctors">
+        <h2>Our Doctors</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <h3>Dr. Ravi Kumar</h3>
+                <p>Cardiologist</p>
+            </div>
+
+            <div class="card">
+                <h3>Dr. Priya Sharma</h3>
+                <p>Neurologist</p>
+            </div>
+
+            <div class="card">
+                <h3>Dr. Arjun</h3>
+                <p>Orthopedic Specialist</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section id="appointment">
+
+        <h2>Book Your Appointment</h2>
+
+        <form id="appointmentForm">
+
+            <input type="text"
+                   id="name"
+                   placeholder="Enter Your Name"
+                   required>
+
+            <input type="email"
+                   id="email"
+                   placeholder="Enter Your Email"
+                   required>
+
+            <input type="tel"
+                   id="phone"
+                   placeholder="Enter Phone Number"
+                   pattern="[0-9]{10}"
+                   required>
+
+            <select id="department" required>
+                <option value="">Select Department</option>
+                <option>Cardiology</option>
+                <option>Neurology</option>
+                <option>Orthopedics</option>
+                <option>Emergency</option>
+            </select>
+
+            <input type="date"
+                   id="date"
+                   required>
+
+            <button type="submit">
+                Book Appointment
+            </button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Email: healthcare@gmail.com</p>
+        <p>Phone: 9876543210</p>
+        <p>Address: Hyderabad, Telangana</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 HealthCare Hospital.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
